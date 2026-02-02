@@ -1,0 +1,1 @@
+export const baseUrlServer="https://localhost:3412"
